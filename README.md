@@ -1,2 +1,2 @@
 # Case: 2025 Recommendation for Internal Capital Deployment
-This is an independent case, set at the end of 2024, where we assume an advisory role inside/toward a risk control division at a theoretical banking institution and develop a recommendation for managing a portfolio of surplus capital over the 2025 operating year in order to meet certain objectives.
+Quantitative analysis of investment strategy selection for a bank's surplus capital portfolio. Implements GBM simulation, bootstrap scenario calibration from SPY/FRED data, and Monte Carlo evaluation of Buy-and-Hold and CPPI strategies across baseline, recession, and expansion scenarios. Includes sensitivity analysis on interest rate and equity regime shocks, with VaR, ES, Omega ratio, and UPR performance metrics.
